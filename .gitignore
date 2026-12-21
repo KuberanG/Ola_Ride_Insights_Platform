@@ -23,3 +23,6 @@ notebooks/
 # Dataset files
 data/processed/
 data/raw/*.xlsx
+
+# Temporary file
+src/sam.txt
